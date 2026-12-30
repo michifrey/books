@@ -4163,6 +4163,128 @@
       ],
       "platform": "Google Play Books",
       "summary": "Kurzer Essay über JavaScript und HTML5 als Grundlage des offenen Webs."
+    },
+    {
+      "id": "wie-du-lernst-ein-team-zu-leiten",
+      "type": "book",
+      "title": "Wie du lernst, ein Team zu leiten",
+      "subtitle": "Der Crashkurs für neue Führungskräfte",
+      "author": "Julie Zhuo",
+      "year": 2019,
+      "topics": [
+        "business"
+      ],
+      "lists": [
+        "thomas"
+      ],
+      "summary": "Die frühere Facebook-Managerin Julie Zhuo erzählt, was sie als junge Führungskraft lernen musste: Feedback geben, gute Meetings leiten, Leute einstellen und ein Team wachsen lassen. Praktisch und nahbar.",
+      "coverSearch": {
+        "title": "The Making of a Manager",
+        "author": "Julie Zhuo"
+      }
+    },
+    {
+      "id": "die-kunst-des-leitens",
+      "type": "book",
+      "title": "Die Kunst des Leitens",
+      "subtitle": "Erfahrungen – Einsichten – Hinweise",
+      "author": "Anton Aigner",
+      "series": "Ignatianische Impulse",
+      "topics": [
+        "glaube",
+        "business"
+      ],
+      "lists": [
+        "thomas"
+      ],
+      "summary": "Kurze Impulse zum Leiten aus der Tradition des Ignatius von Loyola: wie Führung aus innerer Haltung, Unterscheidung und geistlicher Erfahrung wächst."
+    },
+    {
+      "id": "der-tod-des-iwan-iljitsch",
+      "type": "book",
+      "title": "Der Tod des Iwan Iljitsch",
+      "author": "Leo Tolstoi",
+      "year": 1886,
+      "topics": [
+        "roman",
+        "philosophie"
+      ],
+      "lists": [
+        "thomas"
+      ],
+      "summary": "Ein erfolgreicher Richter erkrankt schwer und erkennt im Sterben, dass er an einem wirklichen Leben vorbeigelebt hat. Tolstois kurze Erzählung über Tod, Wahrhaftigkeit und das, was zählt."
+    },
+    {
+      "id": "ich-bleibe-hier",
+      "type": "book",
+      "title": "Ich bleibe hier",
+      "author": "Marco Balzano",
+      "year": 2018,
+      "topics": [
+        "roman",
+        "geschichte"
+      ],
+      "lists": [
+        "thomas"
+      ],
+      "summary": "Roman über das Südtiroler Dorf Graun, das für einen Stausee geflutet wurde – heute ragt nur noch sein Kirchturm aus dem Reschensee. Erzählt von einer Frau, die durch Faschismus, Krieg und Vertreibung an ihrem Ort festhält.",
+      "coverSearch": {
+        "title": "Resto qui",
+        "author": "Marco Balzano"
+      }
+    },
+    {
+      "id": "die-nulllinie",
+      "type": "book",
+      "title": "Die Nulllinie",
+      "subtitle": "Roman aus dem Krieg",
+      "author": "Szczepan Twardoch",
+      "topics": [
+        "roman",
+        "geschichte"
+      ],
+      "lists": [
+        "thomas"
+      ],
+      "summary": "Der polnische Autor Szczepan Twardoch erzählt vom Krieg in der Ukraine aus der Sicht eines Soldaten an der Front – hart, nah und ohne Heldenpathos."
+    },
+    {
+      "id": "situation-und-konstellation",
+      "type": "book",
+      "title": "Situation und Konstellation",
+      "subtitle": "Vom Verschwinden des Spielraums",
+      "author": "Hartmut Rosa",
+      "topics": [
+        "philosophie",
+        "geschichte"
+      ],
+      "lists": [
+        "thomas"
+      ],
+      "summary": "Der Soziologe Hartmut Rosa beschreibt, wie in unserer durchgetakteten, datengesteuerten Welt der Spielraum schwindet, offen auf eine Situation zu antworten.",
+      "related": [
+        "the-brain-at-rest"
+      ]
+    },
+    {
+      "id": "the-brain-at-rest",
+      "type": "book",
+      "title": "The Brain at Rest",
+      "subtitle": "Wie wir durch Nichtstun unser Leben verbessern können",
+      "author": "Joseph Jebelli",
+      "topics": [
+        "wissenschaft",
+        "gesundheit",
+        "gewohnheiten"
+      ],
+      "lists": [
+        "thomas"
+      ],
+      "summary": "Der Neurowissenschaftler Joseph Jebelli erklärt, warum unser Gehirn Ruhe braucht: Im Nichtstun ordnet es Erinnerungen, entstehen Ideen und erholt sich die Psyche. Ein Plädoyer gegen die Dauerbeschäftigung.",
+      "coverSearch": {
+        "title": "The Brain at Rest",
+        "author": "Joseph Jebelli"
+      }
     }
   ],
   "lists": [
